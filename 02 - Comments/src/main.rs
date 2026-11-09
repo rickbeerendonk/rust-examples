@@ -14,12 +14,12 @@ fn main() {
 
 	println!("2");
 
-	/*
-	Multi
-        // Nested
-        /* Nested */
-	line
-	*/
+  /*
+  Multi
+    // Nested line
+    /* Nested block comment (Rust block comments nest) */
+  line
+  */
 
 	println!("3");
 }
