@@ -14,7 +14,7 @@ Each example is an independent Cargo project. From the directory containing its 
 cargo run
 ```
 
-Run the unit-test example with:
+Run the testing and documentation examples with:
 
 ```zsh
 cargo test
